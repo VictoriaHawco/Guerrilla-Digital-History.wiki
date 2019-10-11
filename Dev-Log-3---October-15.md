@@ -10,10 +10,10 @@ https://hackmd.io/T9ND_MPtSmmZMQiFy-cgWg?view
 As stated above, I've compiled notes regarding the research on each of the four pillars of the project (pillars? case studies?)
 On the form of each:
 * Lester B Pearson
-** LBP won the Nobel Peace Prize for his efforts in halting potential violence in the Suez Canal. To complicate his history as Canada's peacekeeper I want to write/record someone introducing him and presenting him the Nobel Peace Prize except instead of listing his accomplishments the presenter will list his controversies
+* * LBP won the Nobel Peace Prize for his efforts in halting potential violence in the Suez Canal. To complicate his history as Canada's peacekeeper I want to write/record someone introducing him and presenting him the Nobel Peace Prize except instead of listing his accomplishments the presenter will list his controversies
 * Famous Five
-** Though they are famous for fighting for women's rights/suffrage, many of the Famous Five also were strong believers in eugenics and sterilization to "cure" the world of problems like alcoholism and mental disabilities.
-** Possible formats include: a sort of candid conversation between the women regarding these problematic views; most likely a dramatic reading of their writings on the eugenics issue
+* * Though they are famous for fighting for women's rights/suffrage, many of the Famous Five also were strong believers in eugenics and sterilization to "cure" the world of problems like alcoholism and mental disabilities.
+* * Possible formats include: a sort of candid conversation between the women regarding these problematic views; most likely a dramatic reading of their writings on the eugenics issue
 * Sir John A MacDonald
 ** Both the most strongly problematic but also contains the most social pitfalls/dangers to problematize
 *** These stories are not my own - treat carefully!
