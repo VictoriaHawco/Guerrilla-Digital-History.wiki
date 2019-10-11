@@ -15,19 +15,28 @@ On the form of each:
 * * Though they are famous for fighting for women's rights/suffrage, many of the Famous Five also were strong believers in eugenics and sterilization to "cure" the world of problems like alcoholism and mental disabilities.
 * * Possible formats include: a sort of candid conversation between the women regarding these problematic views; most likely a dramatic reading of their writings on the eugenics issue
 * Sir John A MacDonald
-** Both the most strongly problematic but also contains the most social pitfalls/dangers to problematize
-*** These stories are not my own - treat carefully!
-** Issues to highlight include: Chinese Head Tax, Canadian Pacific Railway scandal; Indigenous issues re: residential schools
-** Possible formats include: a dramatic reading of SJAM's statements/speeches on the issue of residential schools
-*** Other formats are possible but could be deeply harmful if handled incorrectly, especially as someone not of that community
+* * Both the most strongly problematic but also contains the most social pitfalls/dangers to problematize
+* * * These stories are not my own - treat carefully!
+* * Issues to highlight include: Chinese Head Tax, Canadian Pacific Railway scandal; Indigenous issues re: residential schools
+* * Possible formats include: a dramatic reading of SJAM's statements/speeches on the issue of residential schools
+* * * Other formats are possible but could be deeply harmful if handled incorrectly, especially as someone not of that community
+* Sir Robert Borden
+* * Most important controversy (that I've found so far) refers to his use of military power to quell the Winnipeg General Strike
+* * * Possible formats include: soundscape of the Winnipeg General Strike being quelled (Bloody Saturday)
+
 
 ## The To-Do List
 * Now that I have settled (more or less in certain cases) on formatting for each case study, I can start the writing/recording work, to eventually be uploaded into my Echoes project.
-** I think I'll start with the Lester B Pearson project, just because I have the clearest direction for it
-*** I'm going to write a speech as if introducing him for a Nobel Peace Prize, except instead of accomplishments the speech will list his controversies - short, maybe 5 minutes or so of talking included with applause, no comments from LBP himself I don't think
+* * I think I'll start with the Lester B Pearson project, just because I have the clearest direction for it
+* * * I'm going to write a speech as if introducing him for a Nobel Peace Prize, except instead of accomplishments the speech will list his controversies - short, maybe 5 minutes or so of talking included with applause, no comments from LBP himself I don't think
 * If I can move at a clip of one a week, I should be done by mid-November and then can start compiling and building into Echoes
-** This will build in plenty of stretch room in case I hit a creative or mechanical roadblock
+* * This will build in plenty of stretch room in case I hit a creative or mechanical roadblock
 
 
 
-Conclusions
+## Conclusions
+So far so good! I have a concrete direction, and feel pretty good about the formats for Pearson and Borden's pieces, the other two are fairly general and could perhaps be done differently.
+
+
+### Next Steps
+Next I'll begin proper work on Pearson's piece. First I need to properly _write_ the piece. I need to familiarize myself with Audacity and begin compiling audio clips/recording the thing itself.
