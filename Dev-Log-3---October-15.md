@@ -29,6 +29,9 @@ On the form of each:
 * Now that I have settled (more or less in certain cases) on formatting for each case study, I can start the writing/recording work, to eventually be uploaded into my Echoes project.
 * * I think I'll start with the Lester B Pearson project, just because I have the clearest direction for it
 * * * I'm going to write a speech as if introducing him for a Nobel Peace Prize, except instead of accomplishments the speech will list his controversies - short, maybe 5 minutes or so of talking included with applause, no comments from LBP himself I don't think
+* * * Update - I've finished drafting the mock speech for the Lester Pearson entry, and so will begin editing that and mucking about with text to speech softwares
+* * * * Additionally, I'll begin compiling audio clips for the relevant soundscape - namely, applause
+* * * * Need to check - how to make an audio clip have a sort of microphone echoe
 * If I can move at a clip of one a week, I should be done by mid-November and then can start compiling and building into Echoes
 * * This will build in plenty of stretch room in case I hit a creative or mechanical roadblock
 
@@ -39,4 +42,4 @@ So far so good! I have a concrete direction, and feel pretty good about the form
 
 
 ### Next Steps
-Next I'll begin proper work on Pearson's piece. First I need to properly _write_ the piece. I need to familiarize myself with Audacity and begin compiling audio clips/recording the thing itself.
+Next I've begun proper work on Pearson's piece. Having drafted the piece, I now need to edit it and begin running it through text to speech software or else find someone to record it. I need to familiarize myself with Audacity and begin compiling audio clips/recording the thing itself.
