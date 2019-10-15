@@ -1,6 +1,6 @@
 # Dev Log 3 - October 15
 
-### Stardate October 11
+### Stardate October 15
 In preparation for our studio space on October 15, I've compiled briefs on each of the four monuments that I'll be including in my Echoes tour. The monuments are: the Famous Five, Sir John A MacDonald, Sir Robert Borden, and Lester B Pearson. 
 
 The research briefs include brief biographies, including their accomplishments and controversies, as well as thoughts on their specific relation to the project on what format it might take. I also recorded links to every site I drew research from.
