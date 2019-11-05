@@ -5,7 +5,7 @@
 * I am at the recording phase for the Lester Pearson entry, and after that is recorded I will begin mixing that
 
 ## Thoughts on Paradata
-* I had the idea to use Carleton's Capture/Relay software to essentially videotape the work I do in Audacity to show the process/thought that goes into it, so that I will have that digital process as well as the written summaries and updates.
+* I had the idea to use Carleton's Capture/TechSmith Relay software, or something similar, to essentially screen record the work I do in Audacity to show the process/thought that goes into it, so that I will have that digital process as well as the written summaries and updates.
 
 ## Key Problems
 * I haven't had the time to put more thought into how I will approach the difficult subject of Residential Schools for the John A MacDonald entry, but I think I will follow the advice given in the first studio space seminar and simply use his words full stop as the entry.
