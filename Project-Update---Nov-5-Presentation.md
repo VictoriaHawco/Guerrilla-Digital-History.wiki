@@ -10,4 +10,4 @@
 ## Key Problems
 * I haven't had the time to put more thought into how I will approach the difficult subject of Residential Schools for the John A MacDonald entry, but I think I will follow the advice given in the first studio space seminar and simply use his words full stop as the entry.
 * I've also been thinking lately about the possible ramifications of the gender of the speaker for that and other entries. For example, the Famous Five were examples of early feminism, so should a female voice be used for that recording? 
-* * Who relays these stories/quotes is becoming more important and worth some extra thought. Do I want, even through the lens of this project, my own voice used to parrot these ideas?
+  * Who relays these stories/quotes is becoming more important and worth some extra thought. Do I want, even through the lens of this project, my own voice used to parrot these ideas?
